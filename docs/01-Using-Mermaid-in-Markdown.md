@@ -43,6 +43,7 @@ Mermaid is **not part of Markdown itself**. To standard Markdown, this is an ord
 - **Inside a list**, indent the whole block to line up with the item's text, or the list ends early.
 - **Inside a collapsible `<details>` section**, leave a blank line after `</summary>`, or the block is treated as HTML instead of Markdown.
 - **Keep each diagram small.** GitHub scales wide diagrams down to fit the page, so a large one becomes hard to read.
+- **Expect controls in the bottom-right corner.** GitHub places zoom and move buttons over the diagram, and they can cover part of a wide one in a narrow window. The buttons at the top right open a larger view and copy the source.
 
 ## Where it works on GitHub
 

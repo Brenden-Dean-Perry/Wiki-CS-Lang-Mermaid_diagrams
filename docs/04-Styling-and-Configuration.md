@@ -45,11 +45,8 @@ Settings go in **front matter**, a block between `---` lines at the very top of 
 
 ```text
 ---
-title: Order flow
 config:
   theme: neutral
-  flowchart:
-    curve: stepAfter
 ---
 flowchart LR
     cart[Cart] --> pay[Payment] --> ship[Shipping]
@@ -60,11 +57,8 @@ Result:
 
 ```mermaid
 ---
-title: Order flow
 config:
   theme: neutral
-  flowchart:
-    curve: stepAfter
 ---
 flowchart LR
     cart[Cart] --> pay[Payment] --> ship[Shipping]
@@ -86,7 +80,7 @@ Two more settings are **less dependable**, because they need features that the h
 
 An unavailable value gives **no error**. The diagram is drawn as if the setting weren't there, so check the result on the host where people will read it.
 
-**On GitHub, consider leaving `theme` out.** A theme you set applies to every reader, so a light theme stays light on a dark page.
+**On GitHub, consider leaving `theme` out.** A theme you set applies to every reader, so a light theme stays light on a dark page. This is worst for a diagram title, which front matter can add with a `title: Order flow` line above `config`. The title has no box behind it, so a light theme draws dark text straight onto the dark page. A Markdown heading above the diagram is safer.
 
 Some settings, such as the security level, can't be changed from inside a diagram at all. [Security](05-How-Mermaid-Works.md#security) explains why.
 
